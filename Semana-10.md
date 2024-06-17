@@ -2,6 +2,7 @@ En esta semana 10 en la tecnicatura de programación frsr se trabajaron las sigu
 
 Python: 
 Clase 10-a Capa de datos: logging y postgresql parte 1 
+
 Clase 10-b Capa de datos: logging y postgresql parte 2
 
 JavaScript:
